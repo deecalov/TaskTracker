@@ -265,11 +265,15 @@
             },
             "OpenTelemetry.Extensions.Hosting": {
               "target": "Package",
-              "version": "[1.14.0, )"
+              "version": "[1.16.0, )"
             },
             "Serilog.AspNetCore": {
               "target": "Package",
               "version": "[10.0.0, )"
+            },
+            "System.Text.Json": {
+              "target": "Package",
+              "version": "[10.0.16, )"
             }
           },
           "imports": [
